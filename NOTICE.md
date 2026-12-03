@@ -7,7 +7,7 @@ the open-source components below; each keeps its own licence.
 
 | Project | Licence | What Auvalys owes it |
 |---|---|---|
-| Metrolist (https://github.com/mostafaalagamy/Metrolist) | GPL-3.0 | some translations and constant values that came into Auvalys through the old Auralys app |
+| Metrolist (https://github.com/MetrolistGroup/Metrolist) | GPL-3.0 | some translations and constant values that came into Auvalys through the old Auralys app |
 | SongRec (https://github.com/marin-m/SongRec) | GPL-3.0 | the audio fingerprint method used by music recognition |
 
 **Where the notices live.** `app/licenses/components.json` lists every third-party component of the APK, and

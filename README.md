@@ -72,7 +72,7 @@ use your own server or turn those features off, and respect the server's rules.
 
 ## Credits
 
-- **Metrolist** (GPL-3.0, https://github.com/mostafaalagamy/Metrolist): some translations and constant values that came
+- **Metrolist** (GPL-3.0, https://github.com/MetrolistGroup/Metrolist): some translations and constant values that came
   into Auvalys through the old Auralys app.
 - **SongRec** (GPL-3.0, https://github.com/marin-m/SongRec): the audio fingerprint method used by music recognition.
 - **yt-dlp** (Unlicense): reference for YouTube client names and versions.
